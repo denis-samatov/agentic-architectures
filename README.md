@@ -6,6 +6,19 @@
 
 This repository contains educational implementations of **23 agent architecture patterns**, built primarily with LangChain and LangGraph. It is a living, hands-on reference that connects design concepts with runnable notebook examples.
 
+<p align="center">
+  <a href="notebooks/01_reflection.ipynb"><img alt="Reflection notebook" src="https://img.shields.io/badge/Reflection%20notebook-6D28D9?style=for-the-badge" height="32"></a>
+  <a href="notebooks/14_dry_run.ipynb"><img alt="Dry-run harness" src="https://img.shields.io/badge/Dry--run%20harness-1D4ED8?style=for-the-badge" height="32"></a>
+  <a href="#offline-semantic-regression-tests"><img alt="Offline regression tests" src="https://img.shields.io/badge/Offline%20regression%20tests-0F766E?style=for-the-badge" height="32"></a>
+</p>
+
+<details>
+<summary>Inspect the decision before an action</summary>
+
+Open the [dry-run notebook](notebooks/14_dry_run.ipynb) and follow the proposed tool action into the preview and the approve/reject branch. The example uses a mocked social API. Compare it with [Reflection](notebooks/01_reflection.ipynb), where the loop revises a draft before returning it.
+
+</details>
+
 ## 📖 Start with three notebooks
 
 These are educational examples. They demonstrate orchestration choices and expose intermediate state; they do not establish production readiness or autonomous reliability.
