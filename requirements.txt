@@ -1,9 +1,9 @@
 langchain
-langgraph>=1.1.10,<2
-langgraph-sdk>=0.4.4,<0.5
+langgraph>=1.2.24,<2
+langgraph-sdk>=0.4.14,<0.5
 langchain-nebius
 rich
-python-dotenv>=1.2.2,<2
+python-dotenv>=1.2.4,<2
 langchain-community
 langchain-tavily
 numpy
