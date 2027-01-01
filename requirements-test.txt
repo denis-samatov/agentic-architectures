@@ -1,7 +1,7 @@
 # Tested locally on Python 3.13.5; execution profile, not a cross-platform lock.
 pytest==9.2.0
-langgraph>=1.2.24,<2
-langgraph-sdk>=0.4.14,<0.5
+langgraph>=1.3.6,<2
+langgraph-sdk>=0.4.17,<0.5
 rich==15.0.0
-python-dotenv>=1.2.4,<2
+python-dotenv>=1.2.5,<2
 ipython==9.19.1
